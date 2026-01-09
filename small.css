@@ -1,0 +1,23 @@
+@media (max-width:400px){
+    nav ul {
+        display: none;
+    }
+    .container{
+        width: 95%;
+    }
+        header .container .title{
+        text-align: center;
+    }
+    header .container .img{
+        justify-content: center;
+    }
+    section .container {
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: center;
+    }
+    section .container .card {
+        width: 250px;
+        height: 120px;
+    }
+}

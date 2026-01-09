@@ -17,7 +17,7 @@ ul{
     height: 100%;
 }
 nav{
-    background-color: rgb(53, 116, 230);
+    background-color: rgb(70, 106, 213);
     height: 50px;
     font-weight: bold;
 }
@@ -31,21 +31,18 @@ nav ul li{
     border-radius: 10px;
 }
 nav ul li:hover{
-    background-color: rgb(2, 226, 216);
+    background-color: aquamarine;
 }
 header{
-    background-color: rgb(10, 82, 203);
+    background-color: blue;
     padding-block: 30px;
-    height: 350px;
+    /* height: 350px; */
 }
 header .title{
     width: 60%;
 }
-header .title h1{
+h1{
     margin-bottom: 30px;
-}
-header .title p {
-    line-height: 20px;
 }
 
 .img{
@@ -58,21 +55,20 @@ header .title p {
 .square{
     height: calc((100% / 3) - 20px);
     width: calc((100% / 3) - 20px);
-    background-color:  bluergb(1, 81, 204);
-    border: 13px solid rgb(2, 226, 216);
+    background-color: blue;
+    border: 13px solid rgb(11, 169, 197);
     border-radius: 5px;
 }
 section{
-    background-color: rgb(161, 195, 255);
+    background-color: rgb(94, 163, 243);
     padding-bottom: 230px;
 }
 .card{
     padding: 10px;
-    background-color: rgb(10, 82, 203);
+    background-color: blue;
     margin-top: 10px;
     border-radius: 10px;
     width: calc((100% / 3) - 20px);
-    height: 120px
 }
 .card:not(:last-child){
     margin-right: 10px;
@@ -82,6 +78,7 @@ section{
     gap: 10px;
     margin-bottom: 10px;
     align-items: center;
+    justify-content: center;
 }
 .card div i {
     font-size: 20px;
@@ -89,6 +86,11 @@ section{
 }
 .card p{
     font-size: 15px;
-    line-height: 17px;
-   
+}
+@media (max-width:767px){
+    header .container{
+         gap: 20px;
+        flex-direction: column;
+    }
+
 }
